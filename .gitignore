@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+.Thumbs.db
+.idea
+.vscode
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+*.tfvars
+
+# Secrets
+*.env
+*.pem
+id_rsa
